@@ -1,4 +1,5 @@
 {
+	"landing_title": "Quantas civilizações extraterrestres você acha que existem na Via Láctea?",
 	"context_back": "Voltar",
 	"context_title": "Sobre você e suas crenças",
 	"context_subtitle": "Esta seção é opcional. Suas respostas aqui não afetam o cálculo da sua distribuição de N, mas serão publicadas junto com as demais como dados abertos. Deixe em branco o que preferir não responder.",
@@ -65,7 +66,7 @@
 	"interaction_warning": "Mova ao menos uma alça para continuar.",
 	"intro_back": "Início",
 	"intro_title": "O que é este levantamento?",
-	"intro_body": "Queremos entender como diferentes pessoas percebem a probabilidade de existência de vida extraterrestre no universo. Este é um teste aberto: qualquer pessoa pode responder, sem cadastro, e comparar sua estimativa com a dos outros participantes.",
+	"intro_body": "Quero entender como diferentes pessoas percebem a probabilidade de existência de vida extraterrestre no universo. Este é um teste aberto: qualquer pessoa pode responder, sem cadastro, e comparar sua estimativa com a dos outros participantes.",
 	"intro_eq_title": "A Equação de Drake",
 	"intro_eq_body": "Em 1961, Frank Drake compôs uma estimativa de Fermi — uma equação para estimar N, o número de civilizações extraterrestres detectáveis na Via Láctea, e instigar a discussão da sociedade científica sobre a existência de vida extraterrestre. Ela multiplica sete parâmetros, cada um representando uma etapa do caminho da formação estelar até a comunicação e detecção interestelar. Diferentes versões dessa equação foram propostas ao longo do tempo. Aqui, usaremos a versão de Carl Sagan, que começa com o número de estrelas na Via Láctea.",
 	"intro_why_body": "Os valores dos parâmetros são profundamente incertos e dependem de áreas do conhecimento muito distintas — astrofísica, biologia, ciências cognitivas, etc. Por isso pedimos uma distribuição de probabilidade, e não um único número.",
